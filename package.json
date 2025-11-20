@@ -1,0 +1,13 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "A responsive restaurant menu ordering application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx http-server"
+  },
+  "keywords": ["restaurant", "menu", "ordering", "responsive"],
+  "author": "",
+  "license": "MIT"
+}
